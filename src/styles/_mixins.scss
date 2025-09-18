@@ -1,0 +1,7 @@
+@mixin card-style {
+  background: $card-bg;
+  border: 1px solid #0f0;
+  border-radius: 10px;
+  padding: 1rem;
+  color: $text-green;
+}
